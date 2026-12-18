@@ -1,0 +1,39 @@
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+
+# Pesos de modelos y cachés locales pesadas
+models/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.xml
+.cache/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Salidas locales, progreso y logs con posibles datos protegidos
+logs/
+*.jsonl
+*.log
+progreso_local.csv
+Resultados_Evaluacion_*.xlsx
+~$*.xlsx
+
+# Archivos del sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
